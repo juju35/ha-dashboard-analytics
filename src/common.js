@@ -1,4 +1,4 @@
-const DEFAULTS={illustration:true,illustration_theme:"auto",zoom:true};
+const DEFAULTS={illustration:true,animations:true,illustration_theme:"auto",zoom:true};
 const esc=v=>String(v??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 const bundles=new Map([["en",EN]]);
 const loading=new Map();
@@ -19,6 +19,10 @@ function header(cfg,t,title,subtitle,dark,mini,expanded,scene=SCENE){
  const button=mini&&cfg.zoom!==false?`<button class="expand" aria-expanded="${expanded}" aria-label="${esc(expanded?t.zoom_out:t.zoom_in)}">${expanded?"−":"＋"}</button>`:"";
  return `<header class="${plain?'plain':''}">${plain?'':scene}<i>▥</i><div><b title="${esc(title)}">${esc(title)}</b><small>${esc(subtitle)}</small></div>${button}</header>`;
 }
+// A header written again goes on moving from where it was: every loop counts from the same instant, that of the page.
+const keepLoops=root=>{
+ for (const run of root.getAnimations?.() ?? []) if (run.effect.getTiming().iterations === Infinity) run.startTime = 0;
+};
 class Shell extends HTMLElement{
  constructor(){
   super();
@@ -52,6 +56,7 @@ class Shell extends HTMLElement{
   const scroll=this.el.scrollTop, offset=this.el.querySelector("section")?.scrollTop||0;
   const opened=new Set([...this.el.querySelectorAll("details[open]")].map(d=>d.dataset.key));
   this.el.innerHTML=html;
+  keepLoops(this.shadowRoot);
   for(const d of this.el.querySelectorAll("details"))if(opened.has(d.dataset.key))d.open=true;
   this.el.scrollTop=scroll;if(offset&&this.el.querySelector("section"))this.el.querySelector("section").scrollTop=offset;
  }

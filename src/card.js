@@ -85,9 +85,11 @@ class AnalyticsCard extends Shell{
   const scene=this.tab===3?HEAT:image?SCENE.replace(/<path d="M233 35h73.*?\n/,'').replace('<rect x="326"', '<rect x="228" y="21" width="97" height="40" fill="var(--screen)"/>'+image+'<rect x="326"'):SCENE;
   const glyphs=['M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v5H4zM14 15h6v5h-6z','M3 4h18v13H3zM8 21h8M12 17v4','M4 4l6 16 3-7 7-3Z','M3 12h4l3-8 4 16 3-8h4','M4 6h16M4 12h16M4 18h16M8 4v4M16 10v4M10 16v4'];
   const head=header(this.cfg,t,name,brief?`${d.visits} · ${t.views}`:d.enabled?t.active:t.paused,this.dark,this.mini,this.expanded,scene).replace('<i>▥</i>',this.panelMode?`<i><svg style="position:static;width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="${glyphs[this.tab]}"/></svg></i>`:'<i>▥</i>');
+  // The dashboard of the cards draws itself while the collection is on.
+  const live=d.enabled&&!this.panelMode?head.replace('<header class="','<header class="live '):head;
   const nav=this.panelMode?this.navigation(t):'';
   const content=this.tab===4?'':`<div class="flex"><b>${esc(t.local)}</b>${period}</div>`;
-  this.fill(`<div class="sticky">${head}${nav}</div>`+(brief?'':`<section>${content}${this.body(d,t)}</section>`));
+  this.fill(`<div class="sticky">${live}${nav}</div>`+(brief?'':`<section>${content}${this.body(d,t)}</section>`));
  }
 }
 class Mini extends AnalyticsCard{mini=true}
