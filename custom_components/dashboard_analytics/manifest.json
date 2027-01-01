@@ -1,0 +1,26 @@
+{
+  "domain": "dashboard_analytics",
+  "name": "Dashboard Analytics",
+  "after_dependencies": [
+    "lovelace"
+  ],
+  "categories": [
+    "computers_network.monitoring"
+  ],
+  "codeowners": [
+    "@juju35"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http",
+    "websocket_api",
+    "panel_custom",
+    "frontend"
+  ],
+  "documentation": "https://github.com/juju35/ha-dashboard-analytics",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/juju35/ha-dashboard-analytics/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

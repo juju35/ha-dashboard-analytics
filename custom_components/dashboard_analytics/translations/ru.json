@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "По умолчанию выключено. Разделяйте пути запятыми. Только локальные почасовые счётчики."
+      }
+    },
+    "abort": {
+      "already_configured": "Место уже добавлено."
+    }
+  }
+}

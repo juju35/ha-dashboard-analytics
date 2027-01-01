@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "Av som standard. Separera sökvägar med kommatecken. Endast lokala timräknare."
+      }
+    },
+    "abort": {
+      "already_configured": "Platsen är redan tillagd."
+    }
+  }
+}

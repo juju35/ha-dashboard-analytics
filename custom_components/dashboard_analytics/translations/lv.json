@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "Sākotnēji izslēgts. Ceļus atdaliet ar komatiem. Tikai vietējie stundu skaitītāji."
+      }
+    },
+    "abort": {
+      "already_configured": "Vieta jau ir pievienota."
+    }
+  }
+}

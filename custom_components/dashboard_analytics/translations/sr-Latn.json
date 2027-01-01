@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "Podrazumevano isključeno. Odvojite putanje zarezima. Samo lokalni satni brojači."
+      }
+    },
+    "abort": {
+      "already_configured": "Mesto je već dodato."
+    }
+  }
+}

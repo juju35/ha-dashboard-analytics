@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "Desactivado por defecto. Separe rutas con comas. Solo contadores horarios locales."
+      }
+    },
+    "abort": {
+      "already_configured": "Este lugar ya está configurado."
+    }
+  }
+}

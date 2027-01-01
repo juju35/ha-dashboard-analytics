@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "Off by default. Enter comma-separated dashboard paths. Only hourly counters are retained on this instance."
+      }
+    },
+    "abort": {
+      "already_configured": "This location is already configured."
+    }
+  }
+}

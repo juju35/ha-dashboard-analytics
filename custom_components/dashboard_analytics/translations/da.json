@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "Som standard slået fra. Adskil stier med komma. Kun lokale timetællere."
+      }
+    },
+    "abort": {
+      "already_configured": "Stedet er allerede tilføjet."
+    }
+  }
+}
