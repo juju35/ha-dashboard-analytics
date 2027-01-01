@@ -1,4 +1,4 @@
-const DASHBOARD_ANALYTICS_PANEL_VERSION = '1.0.0';
+const DASHBOARD_ANALYTICS_PANEL_VERSION = '1.0.1';
 class DashboardAnalyticsPanel extends AnalyticsCard{
  constructor(){
   super();this.panelMode=true;
