@@ -12,18 +12,79 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/custom_components/dashboard_analytics/brand/icon.png" alt="Dashboard Analytics" width="120"></p>
 
-<p align="center"><a href="https://buymeacoffee.com/julienstep9">Buy me a coffee</a> · <a href="https://github.com/juju35/ha-dashboard-analytics">Star on GitHub</a></p>
+<p align="center"><a href="https://buymeacoffee.com/julienstep9">Buy me a coffee</a> · <a href="https://github.com/juju35/ha-dashboard-analytics">Star on GitHub</a><br><a href="https://buymeacoffee.com/julienstep9"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a></p>
 
 See which dashboard views and explicitly tracked controls get used, with local aggregate reports.
+
+[Read the user guide](https://juju35.github.io/ha-dashboard-analytics/)
+
+[![Add to the Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=juju35&repository=ha-dashboard-analytics&category=integration)
+
+| Card type | Purpose |
+|---|---|
+| `custom:dashboard-analytics-card` | Compare views and clicks over a selected period |
+| `custom:dashboard-analytics-mini-card` | Show visits at a glance and expand the report |
+| `custom:dashboard-analytics-tracked-card` | Count clicks on one wrapped control with a non-personal label |
+
+<p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/card.png" width="300" alt="card"><img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/mini.png" width="300" alt="mini"></p>
+
+## Features
+
+### Card
+
+Compare views and clicks over a selected period.
+
+### Mini card
+
+Show visits at a glance and expand the report.
+
+### Tracked card
+
+Count clicks on one wrapped control with a non-personal label.
+
+### Overview
+
+The Overview tab shows visits and interactions today or over seven or thirty calendar days.
+
+### Dashboards
+
+The Dashboards tab ranks the selected dashboards and their views.
+
+### Interactions
+
+The Interactions tab ranks explicitly labelled controls.
+
+### Activity
+
+The Activity tab groups clicks by weekday and two-hour slot in Home Assistant local time.
+
+### Settings
+
+The Settings tab controls collection, retention, header size, header visibility and deletion.
+
+## Prerequisites
+
+Home Assistant 2025.8.0 or later. Administrator access is required for reports and settings. Inform users before enabling collection.
 
 <!-- ha-marketplace:exclude-start -->
 ## Installation
 
+### Via the Marketplace (recommended)
+
+Click the button below to add the repository directly.
+
 [![Add to the Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=juju35&repository=ha-dashboard-analytics&category=integration)
 
-After the first release, open **Settings → Marketplace → Custom repositories** and add `https://github.com/juju35/ha-dashboard-analytics` as **integration**. Install **Dashboard Analytics** and restart Home Assistant.
+Then click **Install** and restart Home Assistant.
 
-### Manual installation
+Or manually
+
+1. Open **Settings → Marketplace → Add from link**.
+2. Enter `https://github.com/juju35/ha-dashboard-analytics`.
+3. Select **Integration** and add the repository.
+4. Install the integration and restart Home Assistant.
+
+### Manual
 
 Extract the **dashboard_analytics.zip** release into `config/custom_components/dashboard_analytics/` and restart. For a source checkout, run `python3 scripts/build.py` from the repository root before copying `custom_components/dashboard_analytics/`.
 
@@ -31,19 +92,9 @@ Extract the **dashboard_analytics.zip** release into `config/custom_components/d
 
 ## Configuration
 
-[Read the user guide](docs/content/index.md) · [Published manual after release](https://juju35.github.io/ha-dashboard-analytics/)
-
 Add Dashboard Analytics in **Settings → Devices & services**. Open the administrator sidebar panel. Collection is **off by default**. Tell dashboard users before enabling it. In Settings enter up to 20 dashboard paths without slashes, e.g. `lovelace, dashboard-home`. Choose 1, 7 or 30 days of retention, enable collection and save. Reload existing dashboard tabs after installation.
 
-## Panel
-
-- Overview shows visits and interactions today or over seven or thirty calendar days.
-- Dashboards ranks the selected dashboards and their views.
-- Interactions ranks explicitly labelled controls.
-- Activity groups clicks by weekday and two-hour slot in Home Assistant local time.
-- Settings controls collection, retention, header size, header visibility and deletion.
-
-## Dashboard
+### Dashboard
 
 Administrators can add a full or compact overview in the visual editor. The title, illustration and theme are editable. Set `zoom: false` on the mini card to disable expansion.
 
@@ -64,6 +115,32 @@ card:
   entity: light.desk
 ```
 
+### Configuration options
+
+| Option | Available in |
+|---|---|
+| `title`, `illustration`, `illustration_theme` | Both visual editor and YAML |
+| `zoom` on the mini card | Both visual editor and YAML |
+| `label` and nested `card` in the tracker | YAML only |
+
+### Entities and diagnostics
+
+The integration exposes reports through the administrator panel and cards. It creates no sensor entities. There are no custom actions, events or repairs. Download diagnostics from the integration entry to check the version and whether the entry loaded.
+
+## Screenshots
+
+Examples with fictional data.
+
+| Light | Dark |
+|---|---|
+| <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/card.png" alt="card" width="360"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/card-dark.png" alt="card dark" width="360"> |
+| <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/mini.png" alt="mini" width="360"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/mini-dark.png" alt="mini dark" width="360"> |
+| <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/panel.png" alt="panel" width="360"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/panel-dark.png" alt="panel dark" width="360"> |
+| <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/dashboards.png" alt="dashboards" width="360"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/dashboards-dark.png" alt="dashboards dark" width="360"> |
+| <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/controls.png" alt="controls" width="360"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/controls-dark.png" alt="controls dark" width="360"> |
+| <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/activity.png" alt="activity" width="360"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/activity-dark.png" alt="activity dark" width="360"> |
+| <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/settings.png" alt="settings" width="360"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/settings-dark.png" alt="settings dark" width="360"> |
+
 ## How it works
 
 The browser observes visible Lovelace route changes on enabled dashboards. It ignores query strings and fragments. Use simple dashboard and view paths containing letters, digits, underscores or hyphens. The dashboard root maps to view 0. Reloads count as new visits. Edit mode, embedded browsers, custom routers and cards that do not emit a click can affect coverage.
@@ -72,33 +149,7 @@ Only trusted click events on wrapped cards count. A click records an attempt, in
 
 Counts are batched for up to five seconds. The browser indicator pauses this tab. The server validates dashboard scope and rejects stale batches after clearing or reconfiguration. Reports and settings require administrator rights. Clients can report counts, so the results are indicative. No third-party analytics, raw URLs, text input, service payloads or user identifiers are stored. Use non-sensitive view names and labels. Storage is limited to 256 groups per hour and 30,000 overall. Additional groups can be dropped. A browser closing abruptly or a connection loss can discard pending data.
 
-## Screenshots
-
-Examples with fictional data.
-
-| Light | Dark |
-|---|---|
-| ![card](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/card.png) | ![card dark](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/card-dark.png) |
-| ![mini](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/mini.png) | ![mini dark](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/mini-dark.png) |
-| ![panel](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/panel.png) | ![panel dark](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/panel-dark.png) |
-| ![dashboards](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/dashboards.png) | ![dashboards dark](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/dashboards-dark.png) |
-| ![controls](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/controls.png) | ![controls dark](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/controls-dark.png) |
-| ![activity](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/activity.png) | ![activity dark](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/activity-dark.png) |
-| ![settings](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/settings.png) | ![settings dark](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/settings-dark.png) |
-
-## Configuration options
-
-| Option | Available in |
-|---|---|
-| `title`, `illustration`, `illustration_theme` | Both visual editor and YAML |
-| `zoom` on the mini card | Both visual editor and YAML |
-| `label` and nested `card` in the tracker | YAML only |
-
-## Development
-
-Use Python 3.14 and install `requirements_test.txt`. Run `python scripts/build.py` after modifying the card in `src/`. The generated JavaScript is ignored by Git and assembled again for releases. Run `pytest`, `node --test test/*.test.mjs`, `pre-commit run -a` and `python scripts/check_screenshots.py`. The screenshot workflow uses mock data.
-
-For temporary debug logging add this to configuration.yaml and remove it after testing.
+To debug, add this to `configuration.yaml` and remove it after testing.
 
 ```yaml
 logger:
@@ -106,11 +157,31 @@ logger:
     custom_components.dashboard_analytics: debug
 ```
 
+## Development
+
+Use Python 3.14 and install `requirements_test.txt`. Run `python scripts/build.py` after modifying the card in `src/`. The generated JavaScript is ignored by Git and assembled again for releases. Run `pytest`, `node --test test/*.test.mjs`, `pre-commit run -a` and `python scripts/check_screenshots.py`. The screenshot workflow uses mock data.
+
+```bash
+python -m pip install -r requirements_test.txt
+python scripts/build.py
+python -m pytest
+node --test test/*.test.mjs
+python scripts/check_screenshots.py
+```
+
+The Screenshots workflow renders the compiled cards with fictional data and commits the results to the pull request through the GitHub App.
+
 [Report an issue](https://github.com/juju35/ha-dashboard-analytics/issues) · [Discussions](https://github.com/juju35/homeassistant-projects/discussions)
+
+### Releasing
+
+1. Update `custom_components/dashboard_analytics/manifest.json` and `VERSION` in `const.py` together. Update `DASHBOARD_ANALYTICS_PANEL_VERSION` in `src/panel.js`.
+2. Add a dated section to [CHANGELOG.md](https://github.com/juju35/ha-dashboard-analytics/blob/main/CHANGELOG.md). Run `python scripts/build.py` to derive the card version from the manifest.
+3. Merge the reviewed change after validation. Run **Actions → Release → Run workflow** on `main` and verify the attached `dashboard_analytics.zip`.
 
 ## Translations
 
-Home Assistant loads translations for setup and dashboard controls in 22 languages. Published names and source data retain their original wording.
+Setup and dashboard controls follow the language of Home Assistant in 22 languages. Published names and source data retain their original wording.
 
 | Language | Code |
 |---|---|
