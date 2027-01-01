@@ -12,7 +12,8 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/custom_components/dashboard_analytics/brand/icon.png" alt="Dashboard Analytics" width="120"></p>
 
-<p align="center"><a href="https://buymeacoffee.com/julienstep9">Buy me a coffee</a> · <a href="https://github.com/juju35/ha-dashboard-analytics">Star on GitHub</a><br><a href="https://buymeacoffee.com/julienstep9"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a></p>
+<p align="center">💛 <b>Free and open source.</b> Support my work with a coffee or a <a href="https://github.com/juju35/ha-dashboard-analytics">star on GitHub ⭐</a><br>
+<a href="https://buymeacoffee.com/julienstep9"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a></p>
 
 See which dashboard views and explicitly tracked controls get used, with local aggregate reports.
 
@@ -149,10 +150,11 @@ Only trusted click events on wrapped cards count. A click records an attempt, in
 
 Counts are batched for up to five seconds. The browser indicator pauses this tab. The server validates dashboard scope and rejects stale batches after clearing or reconfiguration. Reports and settings require administrator rights. Clients can report counts, so the results are indicative. No third-party analytics, raw URLs, text input, service payloads or user identifiers are stored. Use non-sensitive view names and labels. Storage is limited to 256 groups per hour and 30,000 overall. Additional groups can be dropped. A browser closing abruptly or a connection loss can discard pending data.
 
-To debug, add this to `configuration.yaml` and remove it after testing.
+To debug:
 
 ```yaml
 logger:
+  default: warning
   logs:
     custom_components.dashboard_analytics: debug
 ```
