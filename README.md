@@ -25,7 +25,7 @@ After the first release, open **Settings → Marketplace → Custom repositories
 
 ### Manual installation
 
-Copy the integration folder under `custom_components` and restart.
+Extract the **dashboard_analytics.zip** release into `config/custom_components/dashboard_analytics/` and restart. For a source checkout, run `python3 scripts/build.py` from the repository root before copying `custom_components/dashboard_analytics/`.
 
 <!-- ha-marketplace:exclude-end -->
 
@@ -86,9 +86,17 @@ Examples with fictional data.
 | ![activity](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/activity.png) | ![activity dark](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/activity-dark.png) |
 | ![settings](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/settings.png) | ![settings dark](https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/settings-dark.png) |
 
+## Configuration options
+
+| Option | Available in |
+|---|---|
+| `title`, `illustration`, `illustration_theme` | Both visual editor and YAML |
+| `zoom` on the mini card | Both visual editor and YAML |
+| `label` and nested `card` in the tracker | YAML only |
+
 ## Development
 
-Use Python 3.14 and install `requirements_test.txt`. Run `python scripts/build.py` after modifying the card in `src/`. Commit the assembled resource. Run `pytest`, `node --test test/*.test.mjs`, `pre-commit run -a` and `python scripts/check_screenshots.py`. The screenshot workflow uses mock data.
+Use Python 3.14 and install `requirements_test.txt`. Run `python scripts/build.py` after modifying the card in `src/`. The generated JavaScript is ignored by Git and assembled again for releases. Run `pytest`, `node --test test/*.test.mjs`, `pre-commit run -a` and `python scripts/check_screenshots.py`. The screenshot workflow uses mock data.
 
 For temporary debug logging add this to configuration.yaml and remove it after testing.
 

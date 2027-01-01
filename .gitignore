@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 .venv/
 report/
+/custom_components/dashboard_analytics/frontend/dashboard-analytics-card.js
