@@ -53,3 +53,14 @@ article[data-panel].shell{background:transparent}
 [data-panel] header svg{mask-image:linear-gradient(to right,transparent,#000 22%)}
 [data-panel] header i{font-style:normal}
 @media(max-height:500px){[data-panel] header{height:46px;background:var(--paper)}[data-panel] header svg,[data-panel] nav span{display:none}}
+/* The veil over the curve is only there while it draws itself. */
+.veil{opacity:0;transform-origin:307px 45px}.up{transform-origin:0 54px}.ring{transform-origin:340px 51px}
+@media (prefers-reduced-motion: no-preference) {
+  .live .veil{animation:da-veil 6s ease-in-out infinite}
+  .live .up{animation:da-up 6s ease-out infinite}
+  .live .u1{animation-delay:.2s}.live .u2{animation-delay:.4s}
+  .live .ring{animation:da-ring 6s ease-in-out infinite}
+}
+@keyframes da-veil{0%,6%{transform:none;opacity:1}38%,99%{transform:scaleX(0);opacity:1}}
+@keyframes da-up{0%,30%{transform:scaleY(.05)}46%{transform:scaleY(1.1)}52%,100%{transform:none}}
+@keyframes da-ring{0%,45%{transform:none}70%,100%{transform:rotate(360deg)}}

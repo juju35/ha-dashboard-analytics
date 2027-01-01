@@ -25,6 +25,7 @@ class Editor extends HTMLElement {
     this.form.schema = [
       { name: "title", selector: { text: {} } },
       { name: "illustration", selector: { boolean: {} } },
+      { name: "animations", selector: { boolean: {} } },
       { name: "illustration_theme", selector: { select: { options: ["auto", "day", "night"].map((value) => ({ value, label: t[`theme_${value}`] })) } } },
       ...(this.mini ? [{ name: "zoom", selector: { boolean: {} } }] : []),
     ];

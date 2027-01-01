@@ -99,10 +99,13 @@ Add Dashboard Analytics in **Settings → Devices & services**. Open the adminis
 
 Administrators can add a full or compact overview in the visual editor. The title, illustration and theme are editable. Set `zoom: false` on the mini card to disable expansion.
 
+`animations` is `true` by default: the dashboard of the header draws itself, while the collection is on. `false` stops everything that moves in this card, as the reduced motion setting of the system does for all of them. The sidebar panel stays still.
+
 ```yaml
 type: custom:dashboard-analytics-card
 title: Dashboard usage
 illustration: true
+animations: true
 illustration_theme: auto
 ```
 
@@ -120,7 +123,7 @@ card:
 
 | Option | Available in |
 |---|---|
-| `title`, `illustration`, `illustration_theme` | Both visual editor and YAML |
+| `title`, `illustration`, `animations`, `illustration_theme` | Both visual editor and YAML |
 | `zoom` on the mini card | Both visual editor and YAML |
 | `label` and nested `card` in the tracker | YAML only |
 
@@ -141,6 +144,12 @@ Examples with fictional data.
 | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/controls.png" alt="controls" width="360"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/controls-dark.png" alt="controls dark" width="360"> |
 | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/activity.png" alt="activity" width="360"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/activity-dark.png" alt="activity dark" width="360"> |
 | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/settings.png" alt="settings" width="360"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/settings-dark.png" alt="settings dark" width="360"> |
+
+### Animations
+
+| Light | Dark |
+|---|---|
+| <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/drawing.gif" alt="the dashboard draws itself, light" width="380"> | <img src="https://raw.githubusercontent.com/juju35/ha-dashboard-analytics/main/screenshots/drawing-dark.gif" alt="the dashboard draws itself, dark" width="380"> |
 
 ## How it works
 
