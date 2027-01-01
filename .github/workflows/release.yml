@@ -51,6 +51,7 @@ jobs:
         id: version
         run: |
           VERSION="$(jq -r .version custom_components/dashboard_analytics/manifest.json)"
+          grep -Fq "DASHBOARD_ANALYTICS_PANEL_VERSION = '$VERSION'" src/panel.js
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           PREVIOUS="$(git tag -l 'v*' --sort=-v:refname | head -n 1)"
           echo "previous=${PREVIOUS#v}" >> "$GITHUB_OUTPUT"
@@ -111,3 +112,11 @@ jobs:
           files: dashboard_analytics.zip
           body_path: notes.md
           make_latest: true
+
+  manual:
+    needs: release
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
