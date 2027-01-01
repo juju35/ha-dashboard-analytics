@@ -1,0 +1,61 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard Analytics · Propositions</title>
+<style>
+*{box-sizing:border-box}body{--paper:#fff;--bg:#edf2f7;--ink:#19283b;--sub:#54657b;--line:#dce4ec;--tint:#f4f7fa;--accent:#5450bb;--sky:#e2e4ff;--sun:#ffca66;--cloud:#fff;--hill:#b3daca;--town:#a7b5e1;--ground:#596895;--window:#9fdbda;--screen:#f5fbff;margin:0;padding:24px;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,sans-serif}
+body.dark{--paper:#1d2737;--bg:#101926;--ink:#edf5ff;--sub:#b0bfd1;--line:#364258;--tint:#263245;--accent:#bab6ff;--sky:#263b57;--sun:#fff2c2;--cloud:#7890ad;--hill:#254752;--town:#345368;--ground:#192f40;--window:#ffe6a1;--screen:#e1eeff}
+main{max-width:864px;margin:auto}nav,.flex,header,.row,.stat{display:flex;align-items:center;justify-content:space-between;gap:8px}nav{margin:0 0 22px}small,.sub{color:var(--sub);font-size:12px}h1{font-size:22px;letter-spacing:-.7px;margin:0 0 3px}h2{font-size:15px;margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,420px));gap:24px}
+article{border-radius:16px;background:var(--paper);box-shadow:0 3px 14px #0e254211;overflow:hidden}header{height:90px;position:relative;background:var(--sky);padding:0 14px;justify-content:flex-start;isolation:isolate}header svg{position:absolute;width:100%;height:90px;inset:0;z-index:-2}header:after{content:'';position:absolute;inset:0 0 6px;background:linear-gradient(90deg,var(--paper),transparent 74%);z-index:-1}header b{font-size:17px;letter-spacing:-.5px}i{font-style:normal;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;font-weight:800;font-size:23px}
+button,select{cursor:pointer;border:1px solid var(--line);border-radius:18px;font:inherit;font-size:12px;color:inherit;padding:6px 11px;background:transparent}select{background:var(--paper)}button:hover,button[aria-pressed=true]{color:var(--accent);border-color:currentColor}section{padding:14px}.tile{background:var(--tint);padding:12px;border-radius:10px;margin-top:10px}em{font:600 11px system-ui;color:var(--accent);border-radius:24px;padding:4px 8px;background:color-mix(in srgb,currentColor 10%,transparent);white-space:nowrap}em.unknown{color:var(--sub)}em.close{color:#bb691e}.dark em.close{color:#ffbf75}.row{padding:10px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.row button{border:0;padding:0;color:var(--accent);font-weight:600}summary{cursor:pointer;color:var(--accent);font-size:12px;margin-top:8px}details{font-size:13px}.num{font-size:26px;letter-spacing:-1px;font-weight:700}.stat>div{flex:1}.bar{height:7px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:6px}.bar div{height:100%;background:var(--accent);border-radius:8px}.chart{display:flex;gap:9px;align-items:flex-end;margin-top:16px;text-align:center}.chart div{flex:1}.chart span{border-radius:5px 5px 2px 2px;display:block;margin:4px 0;background:#90a6eb}.chart div:nth-child(5) span{background:var(--accent)}.dots{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:8px 0}.dots span{aspect-ratio:1;border-radius:4px;background:var(--accent)}footer{margin-top:20px;font-size:12px;color:var(--sub)}.service{font-weight:650;font-size:13px;color:var(--accent);margin-top:6px}.tags{display:flex;gap:6px;flex-wrap:wrap}
+@media(max-width:780px){.grid{grid-template-columns:minmax(0,420px)}main{max-width:420px}body{padding:14px}}@media(max-width:410px){header i{display:none}header:after{background:linear-gradient(90deg,var(--paper) 22%,transparent 80%)}.flex{flex-wrap:wrap}header b{font-size:15px}header svg{width:calc(100% + 24px);left:0}}
+</style><main><nav><div><h1>Dashboard Analytics</h1><small>Home Assistant · Données fictives</small></div><button id="theme" aria-pressed="false">Mode sombre</button></nav><div class="grid"><div><h2>A · Vue d’ensemble</h2><article><header><svg viewBox="0 0 420 90" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><circle cx="362" cy="20" r="13" fill="var(--sun)"/><path stroke="var(--cloud)" stroke-width="2.5" d="M200 17h27m-13-5h20m104 17h45"/>
+<g fill="var(--town)"><path d="M175 82v-22h16V82"/><path d="M194 82v-45h16V82"/><path d="M213 82v-35h16V82"/><path d="M232 82v-25h16V82"/><path d="M251 82v-48h16V82"/><path d="M270 82v-38h16V82"/><path d="M289 82v-28h16V82"/><path d="M308 82v-51h16V82"/><path d="M327 82v-41h16V82"/><path d="M346 82v-31h16V82"/><path d="M365 82v-54h16V82"/><path d="M384 82v-44h16V82"/><path d="M403 82v-34h16V82"/></g>
+<path d="M192 80h228" stroke="var(--ground)" stroke-width="8"/>
+<g stroke="#293858" stroke-width="2" stroke-linejoin="round">
+<path fill="#536695" d="M270 65h21v11l10 4h-42l11-4z"/>
+<rect x="219" y="12" width="124" height="57" rx="6" fill="#344667"/>
+<rect x="224" y="17" width="114" height="46" rx="3" fill="var(--screen)" stroke="none"/>
+<path d="M233 25h34m-34 6h18" stroke="#8999bb" stroke-linecap="round"/>
+<path d="M233 55l16-9 12 3 16-14 13 4 14-13" stroke="#22ad9e" stroke-width="3" fill="none"/>
+<path d="M233 56l16-9 12 3 16-14 13 4 14-13v31h-71" fill="#32baac" opacity=".18" stroke="none"/>
+<path d="M312 54V43m8 11V31m8 23V39" stroke="#9676ec" stroke-width="5"/>
+<circle cx="304" cy="26" r="3" fill="#fff" stroke="#15a790"/>
+<rect x="326" y="34" width="28" height="46" rx="5" fill="#6578ac"/>
+<rect x="329" y="38" width="22" height="36" rx="2" fill="var(--screen)" stroke="none"/>
+<circle cx="340" cy="51" r="7" stroke="#7968ce" fill="none" stroke-width="4"/><path d="M333 51q0-7 7-7" fill="none" stroke="#42cabd" stroke-width="4"/>
+<path d="M333 65h14m-14 4h10" stroke="#9eacd1"/>
+<path d="M376 66q-24-21-19-24 13-1 19 24-3-40 5-35 7 4-5 35 14-30 20-20 1 11-20 20" fill="#3db59c" stroke="#257f7b"/>
+<path fill="#ed986f" d="M365 63h22l-3 17h-16Z"/>
+<path d="M196 61h16v18h-16zM212 65q11-2 7 7l-7 2" fill="#ffc360"/><path d="M199 55q6-3 1-7m6 7q6-3 1-7" stroke="var(--cloud)" fill="none"/>
+</g><path fill="var(--ground)" d="M0 84h420v6H0z"/></svg><i>▥</i><div><b>Fréquentation</b><br><small>Suivi local · Accueil</small></div></header><section><div class="flex"><b>Tableau de bord</b><select id="period" aria-label="Période"><option value="7">7 derniers jours</option><option value="1">Aujourd’hui</option></select></div><div class="tile"><div class="stat"><div><small>Vues ouvertes</small><div class="num" id="views"></div></div><div><small>Interactions</small><div class="num" id="actions"></div></div></div><div class="chart" id="chart"></div></div><div id="top"></div></section></article></div><div><h2>B · Usage des commandes</h2><article><header><svg viewBox="0 0 420 90" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><circle cx="362" cy="20" r="13" fill="var(--sun)"/><path stroke="var(--cloud)" stroke-width="2.5" d="M200 17h27m-13-5h20m104 17h45"/>
+<g fill="var(--town)"><path d="M175 82v-22h16V82"/><path d="M194 82v-45h16V82"/><path d="M213 82v-35h16V82"/><path d="M232 82v-25h16V82"/><path d="M251 82v-48h16V82"/><path d="M270 82v-38h16V82"/><path d="M289 82v-28h16V82"/><path d="M308 82v-51h16V82"/><path d="M327 82v-41h16V82"/><path d="M346 82v-31h16V82"/><path d="M365 82v-54h16V82"/><path d="M384 82v-44h16V82"/><path d="M403 82v-34h16V82"/></g>
+<path d="M192 80h228" stroke="var(--ground)" stroke-width="8"/>
+<g stroke="#293858" stroke-width="2" stroke-linejoin="round">
+<path fill="#536695" d="M270 65h21v11l10 4h-42l11-4z"/>
+<rect x="219" y="12" width="124" height="57" rx="6" fill="#344667"/>
+<rect x="224" y="17" width="114" height="46" rx="3" fill="var(--screen)" stroke="none"/>
+<path d="M233 25h34m-34 6h18" stroke="#8999bb" stroke-linecap="round"/>
+<path d="M233 55l16-9 12 3 16-14 13 4 14-13" stroke="#22ad9e" stroke-width="3" fill="none"/>
+<path d="M233 56l16-9 12 3 16-14 13 4 14-13v31h-71" fill="#32baac" opacity=".18" stroke="none"/>
+<path d="M312 54V43m8 11V31m8 23V39" stroke="#9676ec" stroke-width="5"/>
+<circle cx="304" cy="26" r="3" fill="#fff" stroke="#15a790"/>
+<rect x="326" y="34" width="28" height="46" rx="5" fill="#6578ac"/>
+<rect x="329" y="38" width="22" height="36" rx="2" fill="var(--screen)" stroke="none"/>
+<circle cx="340" cy="51" r="7" stroke="#7968ce" fill="none" stroke-width="4"/><path d="M333 51q0-7 7-7" fill="none" stroke="#42cabd" stroke-width="4"/>
+<path d="M333 65h14m-14 4h10" stroke="#9eacd1"/>
+<path d="M376 66q-24-21-19-24 13-1 19 24-3-40 5-35 7 4-5 35 14-30 20-20 1 11-20 20" fill="#3db59c" stroke="#257f7b"/>
+<path fill="#ed986f" d="M365 63h22l-3 17h-16Z"/>
+<path d="M196 61h16v18h-16zM212 65q11-2 7 7l-7 2" fill="#ffc360"/><path d="M199 55q6-3 1-7m6 7q6-3 1-7" stroke="var(--cloud)" fill="none"/>
+</g><path fill="var(--ground)" d="M0 84h420v6H0z"/></svg><i>▥</i><div><b>Interactions</b><br><small>Suivi local · Accueil</small></div></header><section><div class="flex"><b>Activité sur 7 jours</b><em>183 interactions</em></div><div class="tile"><small>Du lundi au dimanche · par tranche de 2 h</small><div class="dots"></div><div class="flex"><small>0 h</small><small>6 h</small><small>12 h</small><small>18 h</small><small>24 h</small></div></div><h2 style="margin:16px 0 0">Commandes les plus utilisées</h2><div class="row">Éclairage du salon<b>68</b></div><div class="row">Stores du séjour<b>51</b></div><div class="row">Scène « Bonne nuit »<b>39</b></div><details><summary>Autres commandes · 25</summary>Chauffage · 16<br>Ventilation · 9</details></section></article></div></div><footer>Démonstration locale. Aucun événement réel enregistré. Les compteurs mesurent les interactions, sans identifier les personnes.</footer></main>
+<script>const theme=document.querySelector('#theme');theme.onclick=()=>theme.setAttribute('aria-pressed',document.body.classList.toggle('dark'));const period=document.querySelector('#period');
+function draw(){
+ const week=period.value==='7';
+ const a=week?[42,58,39,66,85,62,47]:[14,27,31,45,38,53,21];
+ const labels=week?'Lun Mar Mer Jeu Ven Sam Dim'.split(' '):'6 h 8 h 10 h 12 h 14 h 18 h 22 h'.split(' ');
+ const total=a.reduce((s,n)=>s+n,0);
+ document.querySelector('#views').textContent=total;
+ document.querySelector('#actions').textContent=week?'183':'94';
+ document.querySelector('#chart').innerHTML=a.map((n,i)=>`<div><small>${n}</small><span style="height:${n}px"></span><small>${labels[i]}</small></div>`).join('');
+ document.querySelector('#top').innerHTML=['Accueil','Énergie','Sécurité'].map((x,i)=>`<div style="margin-top:10px"><div class="flex">${x}<b>${(week?[182,133,84]:[116,69,44])[i]}</b></div><div class="bar"><div style="width:${(week?[46,33,21]:[51,30,19])[i]}%"></div></div></div>`).join('');
+}
+period.onchange=draw;draw();
+const heat=document.querySelector('.dots');
+heat.innerHTML=Array.from({length:84},(_,i)=>`<span title="${['Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi','Dimanche'][Math.floor(i/12)]} · ${2*(i%12)} h" style="opacity:${(.06+[0,0,0,3,7,3,4,2,4,9,7,2][i%12]*(.6+.4*Math.sin(i*17))*.1).toFixed(2)}"></span>`).join('');</script></html>
