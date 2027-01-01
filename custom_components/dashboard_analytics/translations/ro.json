@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "Oprit implicit. Separați căile prin virgule. Numai contoare locale orare."
+      }
+    },
+    "abort": {
+      "already_configured": "Locația este deja configurată."
+    }
+  }
+}

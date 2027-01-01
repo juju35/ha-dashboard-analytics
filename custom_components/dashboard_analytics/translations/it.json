@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "Disattivato inizialmente. Separare i percorsi con virgole. Solo contatori orari locali."
+      }
+    },
+    "abort": {
+      "already_configured": "Luogo già configurato."
+    }
+  }
+}

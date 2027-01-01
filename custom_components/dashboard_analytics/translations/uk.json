@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "Типово вимкнено. Розділяйте шляхи комами. Лише локальні погодинні лічильники."
+      }
+    },
+    "abort": {
+      "already_configured": "Місце вже додано."
+    }
+  }
+}

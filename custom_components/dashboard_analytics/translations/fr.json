@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dashboard Analytics",
+        "description": "Collecte désactivée par défaut. Indiquez les chemins des tableaux séparés par des virgules. Seuls les compteurs horaires restent sur cette instance."
+      }
+    },
+    "abort": {
+      "already_configured": "Ce lieu est déjà configuré."
+    }
+  }
+}
